@@ -1,0 +1,72 @@
+﻿profil;image;attendu;detecte;action;resultat
+320x240_q40_bruit8;rien\rien_1.jpg;rien;rien;go;OK
+320x240_q40_bruit8;stop_sign\oi_04e2cd7a942d424c.jpg;stop_sign;stop sign(0.97);stop;OK
+320x240_q40_bruit8;stop_sign\oi_05d4a1a8d2d10d3d.jpg;stop_sign;stop sign(0.94);stop;OK
+320x240_q40_bruit8;stop_sign\oi_05f71f870920c816.jpg;stop_sign;stop sign(0.96);stop;OK
+320x240_q40_bruit8;stop_sign\oi_0957f5ff3cb3a2bb.jpg;stop_sign;stop sign(0.98);stop;OK
+320x240_q40_bruit8;stop_sign\oi_0f739ac580276e5f.jpg;stop_sign;stop sign(0.96) + stop sign(0.92) + stop sign(0.91) + stop sign(0.43);stop;OK
+320x240_q40_bruit8;stop_sign\oi_1d01568a9f8b528f.jpg;stop_sign;stop sign(0.96);stop;OK
+320x240_q40_bruit8;stop_sign\oi_2476bfd11397eaef.jpg;stop_sign;stop sign(0.94);stop;OK
+320x240_q40_bruit8;stop_sign\oi_359cf178d5d71e1e.jpg;stop_sign;stop sign(0.94);stop;OK
+320x240_q40_bruit8;stop_sign\oi_47a0ccf41b7023e2.jpg;stop_sign;stop sign(0.95);stop;OK
+320x240_q40_bruit8;stop_sign\oi_4f45af2129579818.jpg;stop_sign;stop sign(0.98);stop;OK
+320x240_q40_bruit8;stop_sign\oi_5fc1b05213e13e19.jpg;stop_sign;stop sign(0.91);stop;OK
+320x240_q40_bruit8;stop_sign\oi_7607c938b6d5f873.jpg;stop_sign;stop sign(0.97);stop;OK
+320x240_q40_bruit8;stop_sign\oi_76d7d9a132c3c1d6.jpg;stop_sign;stop sign(0.96);stop;OK
+320x240_q40_bruit8;stop_sign\oi_79847a2870686886.jpg;stop_sign;stop sign(0.98);stop;OK
+320x240_q40_bruit8;stop_sign\oi_7f27492e450462f2.jpg;stop_sign;stop sign(0.97);stop;OK
+320x240_q40_bruit8;stop_sign\oi_858c5f7849432243.jpg;stop_sign;stop sign(0.94);stop;OK
+320x240_q40_bruit8;stop_sign\oi_9cd654ace535902c.jpg;stop_sign;stop sign(0.97);stop;OK
+320x240_q40_bruit8;stop_sign\oi_9d73a254d53ebda2.jpg;stop_sign;car(0.94) + stop sign(0.88);stop;OK
+320x240_q40_bruit8;stop_sign\oi_a0766aebae64a7bf.jpg;stop_sign;stop sign(0.96);stop;OK
+320x240_q40_bruit8;stop_sign\oi_bfc788cdd15200ab.jpg;stop_sign;stop sign(0.95);stop;OK
+320x240_q40_bruit8;stop_sign\oi_c02e5d9e7b25e182.jpg;stop_sign;stop sign(0.90);stop;OK
+320x240_q40_bruit8;stop_sign\oi_c34e0a29a4f28902.jpg;stop_sign;stop sign(0.89);stop;OK
+320x240_q40_bruit8;stop_sign\oi_ccc6cc13dd83bfe7.jpg;stop_sign;stop sign(0.97);stop;OK
+320x240_q40_bruit8;stop_sign\oi_cd2f0a3e2c35714e.jpg;stop_sign;stop sign(0.95);stop;OK
+320x240_q40_bruit8;stop_sign\oi_cd44033be4e80926.jpg;stop_sign;stop sign(0.98);stop;OK
+320x240_q40_bruit8;stop_sign\oi_df3578d86e6ce6b2.jpg;stop_sign;stop sign(0.97);slow;OK
+320x240_q40_bruit8;stop_sign\oi_efaa0ce551058199.jpg;stop_sign;stop sign(0.98);stop;OK
+320x240_q40_bruit8;stop_sign\oi_f6199f9633be7c5d.jpg;stop_sign;stop sign(0.96) + car(0.80) + car(0.62) + car(0.58) + car(0.58);stop;OK
+320x240_q40_bruit8;stop_sign\oi_fc4ac866c71b1ab5.jpg;stop_sign;stop sign(0.48);stop;OK
+320x240_q40_bruit8;stop_sign\oi_ff34bd4af5e3f7c4.jpg;stop_sign;stop sign(0.96);stop;OK
+320x240_q40_bruit8;stop_sign\stop_1.jpg;stop_sign;stop sign(0.76);slow;OK
+320x240_q40_bruit8;stop_sign\stop_2.jpg;stop_sign;stop sign(0.97);stop;OK
+320x240_q40_bruit8;stop_sign\stop_3.jpg;stop_sign;stop sign(0.92);slow;OK
+320x240_q40_bruit8;stop_sign\stop_4.jpg;stop_sign;stop sign(0.93);stop;OK
+320x240_q40_bruit8;stop_sign\stop_5.jpg;stop_sign;stop sign(0.96);slow;OK
+320x240_q40_bruit8;traffic_light\feu_2.jpg;traffic_light;traffic light(0.75, vert);go;OK
+320x240_q40_bruit8;traffic_light\feu_3.jpg;traffic_light;traffic light(0.84, orange);slow;OK
+320x240_q40_bruit8;traffic_light\feu_4.jpg;traffic_light;traffic light(0.97, orange);slow;OK
+320x240_q40_bruit8;traffic_light\oi_02dd78f664219bde.jpg;traffic_light;traffic light(0.77, vert);go;OK
+320x240_q40_bruit8;traffic_light\oi_0660c06266751279.jpg;traffic_light;traffic light(0.71, rouge) + traffic light(0.54, inconnu) + traffic light(0.53, vert) + traffic light(0.48, rouge) + traffic light(0.45, inconnu);stop;OK
+320x240_q40_bruit8;traffic_light\oi_1cd04797f44a04a1.jpg;traffic_light;rien;go;RATE
+320x240_q40_bruit8;traffic_light\oi_2c0e54cb2dcad01d.jpg;traffic_light;traffic light(0.86, inconnu) + traffic light(0.73, inconnu) + traffic light(0.65, rouge) + traffic light(0.60, rouge);go;OK
+320x240_q40_bruit8;traffic_light\oi_2e969144f13eb1dc.jpg;traffic_light;traffic light(0.56, vert);go;OK
+320x240_q40_bruit8;traffic_light\oi_37be73f83c029f49.jpg;traffic_light;person(0.71) + person(0.66) + person(0.64) + person(0.48);go;RATE
+320x240_q40_bruit8;traffic_light\oi_3b17ab5107bef9bb.jpg;traffic_light;traffic light(0.90, rouge) + traffic light(0.82, rouge) + traffic light(0.40, inconnu);go;OK
+320x240_q40_bruit8;traffic_light\oi_472433c727aa4d93.jpg;traffic_light;person(0.78) + car(0.63) + car(0.53) + car(0.51);go;RATE
+320x240_q40_bruit8;traffic_light\oi_5b54678ebd8b8af3.jpg;traffic_light;rien;go;RATE
+320x240_q40_bruit8;traffic_light\oi_5e0a138b32ed3dbf.jpg;traffic_light;car(0.88) + traffic light(0.76, rouge) + person(0.67) + car(0.53);go;OK
+320x240_q40_bruit8;traffic_light\oi_63cbeba5233632ad.jpg;traffic_light;traffic light(0.79, inconnu) + car(0.69) + car(0.54);slow;OK
+320x240_q40_bruit8;traffic_light\oi_644395d01b541528.jpg;traffic_light;traffic light(0.85, vert) + traffic light(0.74, orange);slow;OK
+320x240_q40_bruit8;traffic_light\oi_71c3eb3687efa946.jpg;traffic_light;traffic light(0.76, vert);go;OK
+320x240_q40_bruit8;traffic_light\oi_78066a4752bc11fe.jpg;traffic_light;rien;go;RATE
+320x240_q40_bruit8;traffic_light\oi_8d1e53413cd9c13f.jpg;traffic_light;traffic light(0.82, vert);go;OK
+320x240_q40_bruit8;traffic_light\oi_9534dcd470194472.jpg;traffic_light;person(0.78) + bicycle(0.78) + traffic light(0.76, rouge) + person(0.71) + bus(0.67) + person(0.57) + car(0.54) + person(0.51);go;OK
+320x240_q40_bruit8;traffic_light\oi_9c6dd0ebf617ad0d.jpg;traffic_light;traffic light(0.70, inconnu);go;OK
+320x240_q40_bruit8;traffic_light\oi_a7c91fcbe2e958ce.jpg;traffic_light;rien;go;RATE
+320x240_q40_bruit8;traffic_light\oi_acceb61fd5fd7294.jpg;traffic_light;traffic light(0.79, inconnu) + traffic light(0.78, inconnu) + car(0.74) + car(0.70);go;OK
+320x240_q40_bruit8;traffic_light\oi_ad9a8dc4642fc95f.jpg;traffic_light;traffic light(0.78, rouge) + traffic light(0.67, inconnu);stop;OK
+320x240_q40_bruit8;traffic_light\oi_b8a3f2ea385e45b3.jpg;traffic_light;car(0.92) + car(0.91) + car(0.57) + traffic light(0.49, inconnu) + car(0.47) + person(0.43);stop;OK
+320x240_q40_bruit8;traffic_light\oi_b98299663d776aaf.jpg;traffic_light;traffic light(0.50, vert);go;OK
+320x240_q40_bruit8;traffic_light\oi_c1034d2988b33706.jpg;traffic_light;traffic light(0.55, orange);slow;OK
+320x240_q40_bruit8;traffic_light\oi_c7b1e6f7c38fa1a0.jpg;traffic_light;traffic light(0.86, rouge) + traffic light(0.84, inconnu) + car(0.84) + person(0.65) + car(0.63) + car(0.61) + traffic light(0.59, orange);go;OK
+320x240_q40_bruit8;traffic_light\oi_d67533156d52e10c.jpg;traffic_light;traffic light(0.64, inconnu) + person(0.61);go;OK
+320x240_q40_bruit8;traffic_light\oi_d7deef955e16cc20.jpg;traffic_light;person(0.85) + traffic light(0.75, inconnu) + traffic light(0.72, inconnu) + car(0.71) + car(0.61) + traffic light(0.50, inconnu) + truck(0.43);go;OK
+320x240_q40_bruit8;traffic_light\oi_dde9828bc53087c2.jpg;traffic_light;traffic light(0.43, inconnu);go;OK
+320x240_q40_bruit8;traffic_light\oi_ee267b62fd17a9b1.jpg;traffic_light;traffic light(0.92, rouge) + traffic light(0.84, rouge);stop;OK
+320x240_q40_bruit8;traffic_light\oi_f9796848b90791a9.jpg;traffic_light;traffic light(0.53, inconnu) + traffic light(0.53, inconnu);go;OK
+320x240_q40_bruit8;traffic_light\oi_fd9057ccc7dee19f.jpg;traffic_light;traffic light(0.85, rouge) + traffic light(0.82, vert);stop;OK
+320x240_q40_bruit8;traffic_light\photo.jpg;traffic_light;traffic light(0.80, vert);go;OK
+320x240_q40_bruit8;traffic_light\photo_orange_loin.jpg;traffic_light;traffic light(0.86, orange);slow;OK
